@@ -1,0 +1,67 @@
+/* ----- RESPONSIVIDADE PARA SMARTPHONES ----- */
+
+/* Telas até 600px (celulares comuns) */
+@media (max-width: 600px) {
+    .card {
+        padding: 25px;
+        width: 90%;
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    p {
+        font-size: 1.1rem;
+    }
+
+    .heart {
+        font-size: 50px;
+    }
+
+    .btn {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+}
+
+/* Telas muito pequenas — 360px ou menos */
+@media (max-width: 360px) {
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    .heart {
+        font-size: 40px;
+    }
+
+    .btn {
+        padding: 8px 18px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Telas mínimas — 300px (Samsung Mini, iPhone antigos, etc.) */
+@media (max-width: 300px) {
+    .card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    .btn {
+        padding: 7px 15px;
+        font-size: 0.85rem;
+    }
+}

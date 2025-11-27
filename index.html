@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Maria ❤️</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            background: url("imageml1.jpg") no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Fundo translúcido elegante */
+        .card {
+            background: rgba(255, 255, 255, 0.20);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 40px;
+            width: 85%;
+            max-width: 550px;
+            border-radius: 20px;
+            text-align: center;
+            animation: fadeIn 2s ease forwards;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            color: #331377;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(165, 129, 129, 0.7);
+            animation: glow 3s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(255,255,255,0.4); }
+            to   { text-shadow: 0 0 25px rgb(174, 149, 149); }
+        }
+
+        p {
+            color: #140962;
+            font-size: 1.3rem;
+            margin-top: 10px;
+            opacity: 0;
+            animation: fadeIn 2s forwards 1s;
+        }
+
+        /* Coração pulsando */
+        .heart {
+            font-size: 60px;
+            margin: 20px 0;
+            color: #ff4d6d;
+            animation: pulse 1.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            0%   { transform: scale(1); }
+            100% { transform: scale(1.25); }
+        }
+
+        /* Botão de carta */
+        .btn {
+            margin-top: 25px;
+            padding: 12px 28px;
+            background-color: #ff4d6d;
+            color: white;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            opacity: 0;
+            animation: fadeIn 2s forwards 1.5s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background-color: #ff2a50;
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 80, 120, 0.7);
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Para Você, Meu Amor 💞</h1>
+
+        <div class="heart">❤️</div>
+
+        <p>
+            Um presentinho do que venho aprendendo para nossos 2 anos de CASAMENTO!!!
+        </p>
+
+        <!-- BOTÃO QUE ABRE SUA CARTA -->
+        <a href="https://gifft.me/pt/o/l/byd1d8vsefzunubf9hislfbw" target="_blank" class="btn">
+            Abrir Carta 💌
+        </a>
+    </div>
+    
+</body>
+</html>
